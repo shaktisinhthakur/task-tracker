@@ -4,6 +4,7 @@ import { usePathname } from 'next/navigation';
 import { Home, Users, CheckSquare, Key, LogOut, Sparkles } from 'lucide-react';
 import clsx from 'clsx';
 
+
 export default function Sidebar() {
   const pathname = usePathname();
 
